@@ -21,3 +21,5 @@ Route::get('/penjualan', [PenjualanController::class, 'index'])->name('penjualan
 Route::get('/level', [LevelController::class, 'index']); // modifikasi membuat route levelController
 
 Route::get('/kategori', [KategoriController::class, 'index']); // modifikasi membuat route kategoriController
+
+Route::get('/user', [UserController::class, 'index']); // modifikasi membuat route userController
