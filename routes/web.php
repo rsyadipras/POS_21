@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\LevelController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\ProductsController;
 use App\Http\Controllers\PenjualanController;
@@ -15,3 +16,5 @@ Route::prefix('category')->group(function() {
 });
 Route::get('/user/{id}/name/{name}', [UserController::class, 'index'])->name('user');
 Route::get('/penjualan', [PenjualanController::class, 'index'])->name('penjualan');
+
+Route::get('/level', [LevelController::class, 'index']); // modifikasi membuat route levelController
